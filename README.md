@@ -262,6 +262,24 @@ Analyses uploaded CSV system logs using configurable rules to identify suspiciou
 
 <a href="https://github.com/rishabhgnair/logGuard">▶ VIEW PROJECT</a>
 
+ 
+<td width="50%" valign="top">
+
+<img src="https://placehold.co/600x300/260000/FFFFFF?text=ABESCLOUD" width="100%"/>
+
+## 07. ABESCLOUD
+
+**CLOUD-BASED APPLICATION**
+
+A cloud-focused application with backend deployment and user authentication.
+
+**STACK:** Add the verified technologies used in the project.
+
+<a href="YOUR_ABESCLOUD_GITHUB_REPOSITORY_URL">▶ VIEW PROJECT</a>
+
+</td>
+
+
 </td>
 </tr>
 </table>
