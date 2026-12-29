@@ -31,7 +31,7 @@ Here are some ideas to get you started:
 ```
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080000,35:400000,70:990000,100:FF2020&height=250&section=header&text=RISHABH%20NAIR&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20INNOVATOR&descSize=16&descAlignY=60" width="100%"/>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2500&pause=900&color=FF3333&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I%27m+Rishabh.;Full+Stack+Developer+in+Progress.;Building+Ideas+Into+Reality.;Learning.+Coding.+Innovating." />
 
